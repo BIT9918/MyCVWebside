@@ -75,7 +75,7 @@ export default function About() {
   // --- UPDATED DATA WITH ETEC ---
   const certificates = [
     {
-      title: "Python Backend (Flask)",
+      title: "Python Basic (Flask)",
       issuer: "ETEC Center",
       date: "2024",
       description: "Building scalable REST APIs and server-side web applications using the Flask micro-framework.",
